@@ -1,0 +1,13 @@
+{
+  "description": "Alter's personal website",
+  "domain": "is-a.dev",
+  "subdomain": "alterswebsite",
+  "owner": {
+    "repo": "https://github.com/Elitexpert",
+    "email": "alteriterskiy@outlook.com"
+  },
+  "record": {
+    "CNAME": "alterslab.asuscomm.com"
+  },
+  "proxied": false
+}
